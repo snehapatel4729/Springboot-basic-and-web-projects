@@ -11,7 +11,11 @@
 	<groupId>com.cybage</groupId>
 	<artifactId>WebApp</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+<<<<<<< HEAD
 	<name>SpringbootDemoApp</name>
+=======
+	<name>SpringbootWebApp</name>
+>>>>>>> 371b3c0 (Spring webApp CRUD Project)
 	<description>Demo Project for Springboot</description>
 	<url/>
 	<licenses>
@@ -35,6 +39,18 @@
 			<artifactId>spring-boot-starter-webmvc</artifactId>
 		</dependency>
 
+<<<<<<< HEAD
+=======
+
+
+
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-devtools</artifactId>
+			<scope>runtime</scope>
+			<optional>true</optional>
+		</dependency>
+>>>>>>> 371b3c0 (Spring webApp CRUD Project)
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-webmvc-test</artifactId>
